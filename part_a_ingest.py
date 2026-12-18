@@ -3,6 +3,10 @@ import os
 import time
 import json
 import requests
+from dotenv import load_dotenv
+
+# Load environment variables from the .env file
+load_dotenv()
 
 def fetch_all(api, per_page=50, sleep=time.sleep):
     token = os.environ.get("CARE_API_TOKEN", "demo-key")
